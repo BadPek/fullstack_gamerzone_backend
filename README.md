@@ -1,3 +1,5 @@
+> Este backend ahora vive también en trabajo-fullstack_Gamer-Web/backend, con todo el historial. Usar ese repositorio como principal.
+
 # GamerZone — Backend
 
 Backend de microservicios de **GamerZone** (Spring Boot 4.1.2, Java 21, Oracle 21c XE, Flyway, Eureka y Spring Cloud Gateway).
